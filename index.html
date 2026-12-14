@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>포트폴리오</title>
+<script>
+/* ------------------------------------------------------------------
+   여기부터 "내용 끝" 표시까지만 고칩니다.
+   - 따옴표(" ") 안의 글자만 바꿉니다. 따옴표, 쉼표, 괄호는 그대로 둡니다.
+   - 항목을 늘리려면 { ... }, 한 덩어리를 복사해서 바로 아래에 붙입니다.
+   - 항목을 줄이려면 { ... }, 한 덩어리를 통째로 지웁니다.
+   - 고친 뒤 저장하고 브라우저에서 새로고침하면 바로 반영됩니다.
+   - 화면이 하얗게 비면 따옴표나 쉼표가 빠진 곳이 있는지 확인합니다.
+------------------------------------------------------------------ */
+const 내용 = {
+  "강조색": "",
+  "이름": "고요한",
+  "영문이름": "",
+  "직함": "안양대학교 통계데이터사이언스학과",
+  "한줄소개": "현장의 질문을 데이터로 확인합니다.",
+  "분야": "AI 기술 검증 · 데이터 분석 · 결과 시각화",
+  "소개글": "현장에서 반복되는 문제를 확인하고, 실제 기록을 모아 해결 방법을 비교합니다. 분석 결과와 검증 조건을 다른 사람도 살펴볼 수 있도록 화면과 문서로 정리합니다.",
+  "사진": "",
+  "숫자": [
+    {
+      "값": "786세트",
+      "설명": "LCK 세트 예측 검증"
+    },
+    {
+      "값": "0.58등",
+      "설명": "LINEUP LAB 평균 순위 오차"
+    },
+    {
+      "값": "91.8%",
+      "설명": "Turnbook 공개 자체 평가"
+    }
+  ],
+  "프로젝트제목": "프로젝트",
+  "프로젝트": [
+    {
+      "제목": "LINEUP LAB · LCK 선수 평가와 시즌 순위 예측",
+      "구분": "캡스톤디자인",
+      "기간": "2026년 2학기",
+      "요약": "리그 오브 레전드 한국 프로 리그의 경기 기록으로 팀 전력을 평가하고 시즌 최종 순위를 예측했습니다.",
+      "세부": [
+        [
+          "문제",
+          "이전 경기 내용과 출전 선수 정보가 다음 세트와 시즌 순위 예측에 얼마나 도움이 되는지 확인했습니다."
+        ],
+        [
+          "자료",
+          "Oracle’s Elixir의 2020~2026년 LCK 기록을 사용했습니다. 팀 경기력 분석 자료는 3,172세트이며, 세트 단위 분석 파일은 승패·20분 골드 차이·경기 시각 등 8개 항목으로 정리했습니다."
+        ],
+        [
+          "방법",
+          "세트 시각과 팀·포지션을 정리해 선수 기록을 결합했습니다. 경기 직전까지 확인한 팀 경기력과 선수 평점으로 로지스틱 회귀를 적용하고, 남은 일정을 3,000회 모의 진행했습니다."
+        ],
+        [
+          "결과",
+          "2025·2026년 786세트 중 528세트를 맞혔습니다. GPR(글로벌 파워랭킹) 단독 기준은 520세트였습니다. 평균 순위 오차는 0.58등으로 GPR 단독 기준의 0.81등보다 0.23등 낮았습니다."
+        ],
+        [
+          "내 역할",
+          "2인 팀에서 데이터 분석, 예측 결과를 보여주는 웹페이지 구현, 발표 자료 제작을 맡았습니다."
+        ]
+      ],
+      "링크": "https://lck-lineup-lab.pages.dev/",
+      "링크이름": "예측 결과 웹페이지"
+    },
+    {
+      "제목": "Turnbook · AI 대화 기록을 이어주는 검색 도구",
+      "구분": "개인 오픈소스 프로젝트",
+      "기간": "",
+      "요약": "AI 도구에서 세션이 바뀌어도 이전 대화에서 필요한 정보를 다시 찾을 수 있게 만들었습니다.",
+      "세부": [
+        [
+          "문제",
+          "새 세션을 열 때 이전 대화를 다시 설명해야 하는 일을 줄이고 싶었습니다."
+        ],
+        [
+          "자료",
+          "사용자 기기에 저장한 대화 원문을 검색 대상으로 삼았습니다. 공개 평가에는 이전 대화를 토대로 답하는 LongMemEval_S 500문항을 사용했습니다."
+        ],
+        [
+          "방법",
+          "대화를 시간 정보와 함께 저장하고, 질문과 관련된 원문을 키워드와 의미 검색으로 찾습니다. 검색한 기록을 AI 도구에 전달하고 공개 벤치마크로 답변 정확도를 확인했습니다."
+        ],
+        [
+          "결과",
+          "공개 자체 평가에서 gpt-5-mini 답변 기준 500문항 중 459문항이 정답이었습니다. 정확도는 91.8%이며, 질문당 전달한 대화 기록은 중앙값 3.1천 토큰이었습니다."
+        ],
+        [
+          "내 역할",
+          "개인 프로젝트로 대화 수집·검색과 AI 도구 연결을 구현하고, 공개 저장소에 평가 결과를 정리했습니다."
+        ]
+      ],
+      "링크": "https://github.com/goyohan0611-png/turnbook#does-it-work",
+      "링크이름": "공개 저장소와 검증 결과"
+    }
+  ],
+  "역량제목": "분석과 검증",
+  "역량": [
+    {
+      "이름": "데이터 분석",
+      "항목": [
+        "경기 기록 전처리",
+        "시간순 학습·검증",
+        "로지스틱 회귀"
+      ]
+    },
+    {
+      "이름": "AI 기술 검증",
+      "항목": [
+        "비교 조건 설계",
+        "기준 모형과 비교",
+        "오류 사례 분석"
+      ]
+    },
+    {
+      "이름": "결과 전달",
+      "항목": [
+        "웹 대시보드",
+        "분석 보고서",
+        "실행 가능한 Jupyter 노트북"
+      ]
+    }
+  ],
+  "이력제목": "학력과 활동",
+  "이력": [
+    {
+      "기간": "재학",
+      "제목": "통계데이터사이언스학과",
+      "기관": "안양대학교",
+      "설명": "통계데이터캡스톤디자인 프로젝트 수행"
+    }
+  ],
+  "연락처": [
+    {
+      "이름": "GitHub",
+      "표시": "github.com/goyohan0611-png",
+      "주소": "https://github.com/goyohan0611-png"
+    }
+  ]
+};
+/* ------------------------------ 내용 끝 ------------------------------ */
+</script>
+<style>
+:root { --accent: #1f4fd8; --bg: #faf7f0; --ink: #1c1b19; --sub: #6b665d; --line: #ddd6c8; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); line-height: 1.75; word-break: keep-all;
+  font-family: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif; font-size: 16px; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+nav { position: sticky; top: 0; background: rgba(250, 247, 240, .94); border-bottom: 1px solid var(--line); z-index: 5; }
+nav .wrap { display: flex; gap: 22px; padding-top: 12px; padding-bottom: 12px; font-size: 14px; flex-wrap: wrap; }
+nav a { color: var(--sub); }
+nav .me { color: var(--ink); font-weight: 700; margin-right: auto; }
+header { padding: 72px 0 48px; display: flex; gap: 36px; align-items: center; }
+.photo { width: 148px; height: 190px; object-fit: cover; border-radius: 2px; flex: none; }
+.photo-empty { display: flex; align-items: center; justify-content: center; background: var(--accent); color: #fff; font-size: 56px; }
+.serif { font-family: "AppleMyungjo", "Nanum Myeongjo", "Batang", serif; }
+h1 { font-size: 44px; line-height: 1.2; margin: 0; letter-spacing: -.01em; }
+h1 small { display: block; font-size: 16px; color: var(--sub); font-weight: 400; margin-top: 6px; font-family: "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+.role { margin: 14px 0 0; color: var(--accent); font-weight: 700; font-size: 15px; }
+.lead { font-size: 22px; line-height: 1.6; margin: 0 0 14px; }
+.field { font-size: 15px; font-weight: 700; margin: 0 0 14px; }
+.intro { color: var(--sub); margin: 0; }
+.stats { display: flex; gap: 0; margin: 40px 0 0; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--line); }
+.stats div { flex: 1; padding: 18px 0; }
+.stats b { display: block; font-size: 28px; color: var(--accent); }
+.stats span { font-size: 14px; color: var(--sub); }
+section { padding: 56px 0 8px; }
+h2 { font-size: 14px; letter-spacing: .12em; color: var(--sub); margin: 0 0 20px; padding-bottom: 10px; border-bottom: 2px solid var(--ink); font-weight: 700; }
+h2 i { font-style: normal; color: var(--accent); margin-right: 10px; }
+.item { padding: 22px 0; border-bottom: 1px solid var(--line); }
+.item .meta { font-size: 13px; color: var(--sub); display: flex; gap: 12px; }
+.item .meta b { color: var(--accent); }
+.item h3 { font-size: 20px; line-height: 1.45; margin: 6px 0 6px; }
+.item p { margin: 0 0 10px; }
+.detail { display: grid; grid-template-columns: 76px 1fr; gap: 4px 14px; margin: 10px 0; font-size: 14.5px; }
+.detail dt { color: var(--sub); }
+.detail dd { margin: 0; }
+.more { font-size: 14px; font-weight: 700; }
+.group { display: grid; grid-template-columns: 180px 1fr; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.group h3 { margin: 0; font-size: 16px; }
+.group ul { margin: 0; padding: 0; list-style: none; }
+.group li { padding-left: 14px; position: relative; }
+.group li::before { content: ""; position: absolute; left: 0; top: .8em; width: 5px; height: 5px; background: var(--accent); border-radius: 50%; }
+.row { display: grid; grid-template-columns: 150px 1fr; gap: 16px; padding: 13px 0; border-bottom: 1px solid var(--line); }
+.row .when { color: var(--sub); font-size: 14px; padding-top: 2px; }
+.row b { display: block; }
+.row span { color: var(--sub); font-size: 14.5px; display: block; }
+.contact { list-style: none; padding: 0; margin: 0; }
+.contact li { display: grid; grid-template-columns: 150px 1fr; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.c-name { color: var(--sub); font-size: 14px; }
+footer { padding: 48px 0 64px; color: var(--sub); font-size: 13px; }
+@media (max-width: 600px) {
+  header { flex-direction: column; align-items: flex-start; padding-top: 40px; }
+  h1 { font-size: 34px; } .lead { font-size: 19px; }
+  .group, .row, .contact li { grid-template-columns: 1fr; gap: 2px; }
+  .stats { flex-wrap: wrap; } .stats div { flex: 1 1 50%; }
+}
+</style>
+</head>
+<body>
+<div id="page"></div>
+<script>
+// 아래는 화면을 그리는 부분입니다. 고치지 않아도 됩니다.
+const 글 = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const 목록 = (a, f) => (a || []).map(f).join("");
+if (내용.강조색) document.documentElement.style.setProperty("--accent", 내용.강조색);
+document.title = 내용.이름 + " 포트폴리오";
+const 사진 = () => 내용.사진
+  ? `<img class="photo" src="${글(내용.사진)}" alt="${글(내용.이름)} 사진">`
+  : `<div class="photo photo-empty">${글((내용.이름 || "").slice(0, 1))}</div>`;
+const 분야 = () => 내용.분야 ? `<p class="field">${글(내용.분야)}</p>` : "";
+const 세부표 = p => (p.세부 && p.세부.length)
+  ? `<dl class="detail">${목록(p.세부, d => `<dt>${글(d[0])}</dt><dd>${글(d[1])}</dd>`)}</dl>` : "";
+const 링크 = p => p.링크
+  ? `<a class="more" href="${글(p.링크)}" target="_blank" rel="noopener">${글(p.링크이름 || "자세히 보기")} ↗</a>` : "";
+const 연락처 = () => 목록(내용.연락처, c =>
+  `<li><span class="c-name">${글(c.이름)}</span><a href="${글(c.주소)}" target="_blank" rel="noopener">${글(c.표시)}</a></li>`);
+document.getElementById("page").innerHTML = `
+<nav><div class="wrap">
+  <a class="me" href="#top">${글(내용.이름)}</a>
+  <a href="#work">${글(내용.프로젝트제목)}</a><a href="#skill">${글(내용.역량제목)}</a>
+  <a href="#record">${글(내용.이력제목)}</a><a href="#contact">연락처</a>
+</div></nav>
+<div class="wrap" id="top">
+  <header>
+    ${사진()}
+    <div>
+      <h1 class="serif">${글(내용.이름)}<small>${글(내용.영문이름)}</small></h1>
+      <p class="role">${글(내용.직함)}</p>
+    </div>
+  </header>
+  <p class="lead serif">${글(내용.한줄소개)}</p>
+  ${분야()}
+  <p class="intro">${글(내용.소개글)}</p>
+  <div class="stats">${목록(내용.숫자, n => `<div><b class="serif">${글(n.값)}</b><span>${글(n.설명)}</span></div>`)}</div>
+
+  <section id="work">
+    <h2><i>01</i>${글(내용.프로젝트제목)}</h2>
+    ${목록(내용.프로젝트, p => `<article class="item">
+      <div class="meta"><b>${글(p.구분)}</b><span>${글(p.기간)}</span></div>
+      <h3 class="serif">${글(p.제목)}</h3>
+      <p>${글(p.요약)}</p>
+      ${세부표(p)}${링크(p)}
+    </article>`)}
+  </section>
+
+  <section id="skill">
+    <h2><i>02</i>${글(내용.역량제목)}</h2>
+    ${목록(내용.역량, g => `<div class="group"><h3>${글(g.이름)}</h3><ul>${목록(g.항목, x => `<li>${글(x)}</li>`)}</ul></div>`)}
+  </section>
+
+  <section id="record">
+    <h2><i>03</i>${글(내용.이력제목)}</h2>
+    ${목록(내용.이력, r => `<div class="row"><div class="when">${글(r.기간)}</div><div><b>${글(r.제목)}</b><span>${글(r.기관)}</span>${r.설명 ? `<span>${글(r.설명)}</span>` : ""}</div></div>`)}
+  </section>
+
+  <section id="contact">
+    <h2><i>04</i>연락처</h2>
+    <ul class="contact">${연락처()}</ul>
+  </section>
+  <footer>${글(내용.이름)} · ${글(내용.영문이름)}</footer>
+</div>`;
+</script>
+</body>
+</html>
